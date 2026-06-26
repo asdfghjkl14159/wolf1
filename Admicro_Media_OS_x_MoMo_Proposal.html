@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admicro media OS x MoMo | Đề xuất hợp tác</title>
+  <style>
+    :root{
+      --momo:#a50064;
+      --momo-2:#d82b8a;
+      --momo-3:#ff7ac8;
+      --ink:#15121a;
+      --muted:#706776;
+      --soft:#fff3fa;
+      --soft-2:#f7eff6;
+      --line:#ecd8e7;
+      --card:#ffffff;
+      --dark:#221225;
+      --green:#0e8f6b;
+      --orange:#ff9f1c;
+      --blue:#2c7be5;
+      --radius:28px;
+      --shadow:0 24px 80px rgba(165,0,100,.14);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Arial,sans-serif;color:var(--ink);background:linear-gradient(180deg,#fff 0%,#fff8fc 42%,#fff 100%);}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1180px,92vw);margin:auto}
+    .nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.82);backdrop-filter:blur(18px);border-bottom:1px solid rgba(236,216,231,.65)}
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 0}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.02em}
+    .brand-mark{width:42px;height:42px;border-radius:14px;background:radial-gradient(circle at 30% 25%,#ffaddd 0 20%,var(--momo-2) 45%,var(--momo) 100%);box-shadow:0 10px 28px rgba(165,0,100,.25);display:grid;place-items:center;color:#fff;font-size:13px}
+    .links{display:flex;gap:18px;font-size:14px;color:#594c5c;align-items:center;white-space:nowrap}
+    .links a{padding:8px 10px;border-radius:999px}
+    .links a:hover{background:var(--soft)}
+    .hero{position:relative;overflow:hidden;padding:70px 0 54px}
+    .hero:before{content:"";position:absolute;inset:-20% -10% auto auto;width:620px;height:620px;background:radial-gradient(circle,rgba(216,43,138,.2),rgba(216,43,138,0) 64%);z-index:-1}
+    .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:42px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--momo);font-size:13px;font-weight:750;box-shadow:0 10px 30px rgba(165,0,100,.08)}
+    h1{font-size:clamp(44px,6vw,82px);line-height:.96;letter-spacing:-.07em;margin:20px 0 20px;max-width:820px}
+    h1 span{color:var(--momo)}
+    .lead{font-size:clamp(18px,2vw,22px);line-height:1.55;color:#4e4452;max-width:760px;margin:0 0 28px}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 18px;border-radius:999px;font-weight:760;border:1px solid var(--line);background:#fff;box-shadow:0 12px 30px rgba(165,0,100,.08)}
+    .btn.primary{background:var(--momo);color:#fff;border-color:var(--momo);box-shadow:0 16px 42px rgba(165,0,100,.26)}
+    .phone{position:relative;margin:auto;width:min(405px,78vw);aspect-ratio:9/16;border-radius:54px;padding:16px;background:linear-gradient(145deg,#30142e,#120713);box-shadow:0 40px 100px rgba(39,11,38,.28)}
+    .screen{height:100%;border-radius:40px;background:linear-gradient(180deg,#fff 0%,#fff4fa 100%);overflow:hidden;position:relative;padding:24px}
+    .screen-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+    .momo-logo{width:58px;height:58px;border-radius:19px;background:var(--momo);color:white;display:grid;place-items:center;font-size:16px;font-weight:900;box-shadow:0 12px 28px rgba(165,0,100,.25)}
+    .pill{font-size:12px;color:#fff;background:linear-gradient(90deg,var(--momo),var(--momo-2));padding:8px 10px;border-radius:999px;font-weight:750}
+    .balance{padding:18px;border-radius:24px;color:#fff;background:linear-gradient(135deg,var(--momo),#651054);box-shadow:0 18px 50px rgba(165,0,100,.24)}
+    .balance small{opacity:.78}.balance strong{display:block;font-size:26px;margin-top:6px;letter-spacing:-.03em}
+    .app-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .app{background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px 8px;text-align:center;box-shadow:0 8px 24px rgba(165,0,100,.06)}
+    .app i{display:block;width:34px;height:34px;border-radius:13px;margin:0 auto 8px;background:var(--soft);position:relative}
+    .app:nth-child(2) i{background:#eaf7ff}.app:nth-child(3) i{background:#fff0d6}.app:nth-child(4) i{background:#eef8ee}.app:nth-child(5) i{background:#f1edff}.app:nth-child(6) i{background:#ffe9ef}
+    .app span{font-size:12px;font-weight:760;color:#3e3542}
+    .journey{position:absolute;right:22px;bottom:22px;left:22px;background:rgba(255,255,255,.84);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:24px;padding:14px;box-shadow:0 16px 42px rgba(165,0,100,.14)}
+    .journey b{display:block;font-size:13px;margin-bottom:10px}.steps{display:flex;align-items:center;gap:7px}.dot{height:8px;flex:1;border-radius:999px;background:#ecd6e5}.dot.on{background:var(--momo)}
+    .stat-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+    .mini-stat{border:1px solid var(--line);background:rgba(255,255,255,.78);border-radius:22px;padding:18px;box-shadow:0 10px 32px rgba(165,0,100,.06)}
+    .mini-stat strong{font-size:30px;color:var(--momo);letter-spacing:-.05em;display:block}.mini-stat span{color:var(--muted);font-size:14px;line-height:1.35}
+    section{padding:72px 0}
+    .section-title{max-width:890px;margin-bottom:30px}.kicker{font-weight:850;color:var(--momo);letter-spacing:.08em;text-transform:uppercase;font-size:13px;margin-bottom:10px}.section-title h2{font-size:clamp(34px,4vw,56px);line-height:1.02;letter-spacing:-.055em;margin:0 0 16px}.section-title p{font-size:18px;line-height:1.62;color:#5f5563;margin:0}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:22px}.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 14px 50px rgba(165,0,100,.07);position:relative;overflow:hidden}.card:after{content:"";position:absolute;inset:auto -60px -70px auto;width:180px;height:180px;background:radial-gradient(circle,rgba(216,43,138,.11),rgba(216,43,138,0) 68%)}
+    .num{font-size:13px;color:var(--momo);font-weight:850;margin-bottom:16px}.card h3{font-size:23px;line-height:1.15;letter-spacing:-.035em;margin:0 0 12px}.card p,.card li{font-size:15.5px;line-height:1.58;color:#665d69}.card ul{margin:14px 0 0;padding-left:18px}
+    .dark-block{background:linear-gradient(135deg,#28102a,#150917);border-radius:36px;color:#fff;padding:42px;box-shadow:0 28px 90px rgba(32,10,33,.28);overflow:hidden;position:relative}.dark-block:before{content:"";position:absolute;right:-140px;top:-150px;width:420px;height:420px;border-radius:999px;background:radial-gradient(circle,rgba(255,122,200,.27),rgba(255,122,200,0) 68%)}.dark-block h2{font-size:clamp(34px,4vw,56px);line-height:1.02;letter-spacing:-.055em;margin:0 0 18px;position:relative}.dark-block p{color:#ebddea;line-height:1.65;font-size:18px;position:relative;max-width:850px}
+    .layer{display:grid;grid-template-columns:220px 1fr;gap:22px;align-items:start;border-top:1px solid var(--line);padding:26px 0}.layer:first-child{border-top:0}.layer h3{margin:0;font-size:24px;color:var(--momo);letter-spacing:-.035em}.layer p{margin:0 0 12px;color:#514755;line-height:1.6}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{font-size:12px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 10px;color:#655667;font-weight:700}
+    .tabs{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 20px}.tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 14px;font-weight:800;color:#5d4e60;cursor:pointer}.tab.active{background:var(--momo);color:#fff;border-color:var(--momo)}.territory-panel{display:none}.territory-panel.active{display:grid;grid-template-columns:.92fr 1.08fr;gap:22px}.big-label{font-size:44px;line-height:1;letter-spacing:-.065em;color:var(--momo);font-weight:900;margin-bottom:18px}.moment-list{display:grid;gap:12px}.moment{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:22px;padding:16px}.moment i{min-width:34px;height:34px;border-radius:12px;background:var(--soft);display:grid;place-items:center;color:var(--momo);font-style:normal;font-weight:900}.moment b{display:block;font-size:15.5px;margin-bottom:4px}.moment span{font-size:14px;color:#675d69;line-height:1.45}
+    .timeline{display:grid;gap:14px}.phase{display:grid;grid-template-columns:190px 1fr;gap:22px;align-items:stretch}.phase .time{background:var(--momo);color:#fff;border-radius:24px;padding:20px;font-weight:900;letter-spacing:-.02em}.phase .content{background:#fff;border:1px solid var(--line);border-radius:24px;padding:20px}.phase h3{margin:0 0 8px;font-size:22px;letter-spacing:-.03em}.phase p{margin:0;color:#655b68;line-height:1.55}.creative-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.creative{border:1px solid var(--line);background:#fff;border-radius:24px;padding:20px}.creative .context{font-size:13px;font-weight:850;color:var(--momo);text-transform:uppercase;letter-spacing:.05em}.creative h3{font-size:24px;letter-spacing:-.04em;margin:10px 0 8px}.creative p{margin:0;color:#605762;line-height:1.55}.measure{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.measure .card{padding:20px;border-radius:22px}.measure b{display:block;color:var(--momo);font-size:13px;margin-bottom:8px}.measure span{font-size:14px;line-height:1.45;color:#665b69}
+    .footer{background:#160817;color:#fff;padding:54px 0 34px}.footer-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}.footer h2{font-size:42px;letter-spacing:-.055em;line-height:1;margin:0 0 16px}.footer p{color:#e4d5e2;line-height:1.65}.contact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.13);border-radius:28px;padding:24px}.contact b{display:block;font-size:22px;margin-bottom:10px}.source{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:18px;color:#bdaabd;font-size:12px;line-height:1.55}
+    @media(max-width:900px){.hero-grid,.grid-2,.grid-3,.grid-4,.territory-panel.active,.footer-grid{grid-template-columns:1fr}.links{display:none}.stat-strip,.measure{grid-template-columns:repeat(2,1fr)}.layer,.phase{grid-template-columns:1fr}.creative-grid{grid-template-columns:1fr}h1{font-size:48px}.dark-block{padding:28px}.phone{margin-top:18px}}
+    @media(max-width:560px){.stat-strip,.measure{grid-template-columns:1fr}.hero{padding-top:42px}.section-title h2,.dark-block h2{font-size:34px}.card{padding:22px}.phase .time{border-radius:20px}.footer h2{font-size:34px}}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand"><span class="brand-mark">MoMo</span><span>Admicro media OS x MoMo</span></a>
+      <div class="links">
+        <a href="#strategy">Cơ hội</a>
+        <a href="#admicro-os">Admicro media OS</a>
+        <a href="#territories">Trụ cột</a>
+        <a href="#creative">Sáng tạo</a>
+        <a href="#partnership">Hợp tác</a>
+      </div>
+    </div>
+  </nav>
+
+  <header id="top" class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Đề xuất hợp tác Admicro media OS x MoMo 2026</div>
+        <h1>Giúp <span>MoMo</span> sở hữu đúng khoảnh khắc tài chính, thanh toán và tiêu dùng hằng ngày.</h1>
+        <p class="lead">Admicro media OS giúp MoMo kết nối vai trò “trợ thủ tài chính với AI” với các điểm chạm đời sống: nội dung uy tín, di chuyển, DOOH, kích hoạt gần điểm tiêu dùng, merchant ecosystem và dữ liệu tái tiếp cận.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#strategy">Xem tóm tắt chiến lược</a>
+          <a class="btn" href="#territories">Xem 4 trụ cột MoMo</a>
+        </div>
+        <div class="stat-strip">
+          <div class="mini-stat"><strong>01</strong><span>Người dùng đô thị, Gen Z, gia đình trẻ, dân văn phòng, merchants/SME</span></div>
+          <div class="mini-stat"><strong>02</strong><span>Khoảnh khắc chuyển tiền, thanh toán, hóa đơn, mua sắm, giải trí</span></div>
+          <div class="mini-stat"><strong>03</strong><span>Admicro media OS kết nối online, offline, mobility, DOOH và điểm bán</span></div>
+          <div class="mini-stat"><strong>04</strong><span>Tác động tới nhận biết, dùng tính năng, giao dịch và giữ chân</span></div>
+        </div>
+      </div>
+      <div class="phone" aria-label="MoMo financial assistant illustration">
+        <div class="screen">
+          <div class="screen-top"><div class="momo-logo">MoMo</div><div class="pill">AI Financial Assistant</div></div>
+          <div class="balance"><small>Khoảnh khắc hôm nay</small><strong>Thanh toán • Quản lý • Tận hưởng</strong></div>
+          <div class="app-grid">
+            <div class="app"><i></i><span>QR Pay</span></div>
+            <div class="app"><i></i><span>Hóa đơn</span></div>
+            <div class="app"><i></i><span>Ăn uống</span></div>
+            <div class="app"><i></i><span>Di chuyển</span></div>
+            <div class="app"><i></i><span>Giải trí</span></div>
+            <div class="app"><i></i><span>Tài chính</span></div>
+          </div>
+          <div class="journey"><b>Consumer journey</b><div class="steps"><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot"></span><span class="dot"></span></div></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="strategy">
+      <div class="wrap">
+        <div class="section-title">
+          <div class="kicker">Tóm tắt chiến lược</div>
+          <h2>Admicro media OS giúp MoMo chuyển từ “ứng dụng thanh toán” thành một hệ trải nghiệm tài chính gắn với từng khoảnh khắc đời sống.</h2>
+          <p>Với MoMo, cơ hội truyền thông không chỉ nằm ở độ phủ. Cơ hội lớn hơn là hiện diện đúng lúc người dùng đang có nhu cầu: cần trả tiền, cần kiểm soát chi tiêu, cần mua dịch vụ, cần ưu đãi, cần đặt vé, cần hỗ trợ tài chính hoặc cần một cách đơn giản hơn để quản lý tiền.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card"><div class="num">01</div><h3>Moment-led media</h3><p>Không mua kênh rời rạc, mà điều phối theo khoảnh khắc: lương về, cuối tuần, hóa đơn đến hạn, đi làm, đi chơi, ăn uống, mua sắm, du lịch, Tết.</p></div>
+          <div class="card"><div class="num">02</div><h3>Use-case education</h3><p>Mỗi lớp media giúp người dùng hiểu một lý do cụ thể để mở MoMo: thanh toán nhanh, quản lý chi tiêu, mua vé, trả hóa đơn, dùng ưu đãi hoặc khám phá dịch vụ tài chính.</p></div>
+          <div class="card"><div class="num">03</div><h3>Commerce activation</h3><p>Kết nối truyền thông với merchant/partner để biến nhận biết thành hành động: scan QR, nhận voucher, lưu ưu đãi, ghé điểm bán, tải app hoặc quay lại sử dụng.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="dark-block">
+          <h2>Mỗi giao dịch đều bắt đầu từ một nhu cầu rất đời thường.</h2>
+          <p>Người dùng không chỉ “mở ví điện tử”. Họ đang trả tiền ly cà phê, chia tiền bữa ăn, đặt vé xem phim, thanh toán hóa đơn, mua vé máy bay, ủng hộ thiện nguyện, kiểm soát chi tiêu hoặc tìm một lựa chọn tài chính phù hợp. Khi truyền thông đi theo các nhu cầu thật này, MoMo có thể tăng vai trò từ payment tool thành financial companion.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="admicro-os">
+      <div class="wrap">
+        <div class="section-title">
+          <div class="kicker">Giới thiệu Admicro media OS</div>
+          <h2>Một hệ vận hành media giúp MoMo kết nối app, partner, merchant và người dùng trên cùng một logic triển khai.</h2>
+          <p>Admicro media OS được thiết kế như một lớp điều phối: nội dung tạo niềm tin, mobility và DOOH tạo nhắc nhớ theo bối cảnh, Awing kích hoạt gần điểm tiêu dùng, dữ liệu giúp tái tiếp cận và tối ưu theo hành vi.</p>
+        </div>
+        <div class="card">
+          <div class="layer"><h3>ADMICRO Website</h3><div><p>Premium news network, native storytelling, video ads và premium display giúp MoMo xây dựng trust, feature education và use-case storytelling trong môi trường nội dung uy tín.</p><div class="tags"><span class="tag">Finance education</span><span class="tag">Lifestyle content</span><span class="tag">Native storytelling</span><span class="tag">Premium display</span></div></div></div>
+          <div class="layer"><h3>GreenSM</h3><div><p>App banner, ưu đãi số và nhận diện trên hành trình di chuyển giúp MoMo xuất hiện trong các micro-moment có nhu cầu thanh toán, đặt xe, ăn uống, mua sắm hoặc hoàn tiền.</p><div class="tags"><span class="tag">Mobility moment</span><span class="tag">Commuting</span><span class="tag">Airport / office</span><span class="tag">QR & voucher</span></div></div></div>
+          <div class="layer"><h3>DOOH</h3><div><p>Elevator LCD, digital frame, LED billboard tại chung cư, văn phòng, TTTM, sân bay và trục đường lớn giúp MoMo củng cố ghi nhớ thương hiệu trong đời sống hằng ngày.</p><div class="tags"><span class="tag">Urban reach</span><span class="tag">Office building</span><span class="tag">Residential</span><span class="tag">Shopping mall</span></div></div></div>
+          <div class="layer"><h3>Awing</h3><div><p>Wifi marketing, coupon/voucher và survey tại café, nhà hàng, gym, trường học, TTTM và điểm mua sắm giúp MoMo kích hoạt gần thời điểm phát sinh giao dịch.</p><div class="tags"><span class="tag">Near-store activation</span><span class="tag">Coupon</span><span class="tag">Survey</span><span class="tag">Merchant data</span></div></div></div>
+          <div class="layer"><h3>Data & Retargeting</h3><div><p>Gắn kết các tương tác media thành tệp hành vi: đã xem nội dung tài chính, đã tương tác voucher, đã ở gần merchant, đã quan tâm dịch vụ — từ đó tái tiếp cận theo mục tiêu cụ thể.</p><div class="tags"><span class="tag">Sequential messaging</span><span class="tag">Audience building</span><span class="tag">Full-funnel report</span><span class="tag">Optimization</span></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-title">
+          <div class="kicker">Bối cảnh người dùng MoMo</div>
+          <h2>Ba chuyển dịch khiến truyền thông theo khoảnh khắc trở nên quan trọng hơn.</h2>
+        </div>
+        <div class="grid-3">
+          <div class="card"><div class="num">Chuyển dịch 01</div><h3>Từ ví điện tử sang trợ thủ tài chính</h3><p>Người dùng cần một app giúp mọi việc liên quan đến tiền trở nên đơn giản hơn: thanh toán, theo dõi chi tiêu, nhắc hóa đơn, gợi ý dịch vụ và hỗ trợ ra quyết định.</p></div>
+          <div class="card"><div class="num">Chuyển dịch 02</div><h3>Ưu đãi phải gắn với ngữ cảnh</h3><p>Voucher, hoàn tiền và ưu đãi chỉ thật sự có giá trị khi xuất hiện đúng lúc: gần quán ăn, trong TTTM, trước cuối tuần, khi đặt vé hoặc trước dịp mua sắm lớn.</p></div>
+          <div class="card"><div class="num">Chuyển dịch 03</div><h3>Merchant cần tăng trưởng bằng dữ liệu</h3><p>Cửa hàng và đối tác không chỉ cần nhận thanh toán. Họ cần traffic, khách quay lại, ưu đãi dễ đo lường và công cụ giúp tối ưu doanh thu theo từng chiến dịch.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="territories">
+      <div class="wrap">
+        <div class="section-title">
+          <div class="kicker">Bốn lãnh địa tăng trưởng</div>
+          <h2>Mỗi trụ cột MoMo cần một nhóm khoảnh khắc đủ rõ để truyền thông và kích hoạt dài hạn.</h2>
+          <p>Chọn từng trụ cột để xem vai trò chiến lược, occasion tiêu dùng và cách Admicro media OS có thể điều phối điểm chạm.</p>
+        </div>
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-tab="pay">Everyday Pay</button>
+          <button class="tab" data-tab="finance">Smart Finance</button>
+          <button class="tab" data-tab="lifestyle">Lifestyle Rewards</button>
+          <button class="tab" data-tab="merchant">Merchant Growth</button>
+        </div>
+        <div id="pay" class="territory-panel active">
+          <div class="card"><div class="big-label">Chạm là xong. Ngày nhẹ hơn.</div><p>MoMo trở thành lựa chọn mặc định trong các giao dịch lặp lại hằng ngày: QR tại cửa hàng, chuyển tiền, nạp tiền, hóa đơn, chia tiền nhóm và thanh toán dịch vụ.</p></div>
+          <div class="moment-list">
+            <div class="moment"><i>1</i><div><b>Đi làm / đi học</b><span>Nhắc nhớ thanh toán nhanh khi mua cà phê, ăn sáng, gửi xe, đặt xe hoặc mua sắm nhỏ.</span></div></div>
+            <div class="moment"><i>2</i><div><b>Hóa đơn đến hạn</b><span>Nội dung hướng dẫn và retargeting theo chu kỳ: điện, nước, internet, điện thoại, bảo hiểm.</span></div></div>
+            <div class="moment"><i>3</i><div><b>Cuối tuần / tụ họp</b><span>Gắn MoMo với chia tiền, mua vé, ăn uống, giải trí và ưu đãi tại partner.</span></div></div>
+          </div>
+        </div>
+        <div id="finance" class="territory-panel">
+          <div class="card"><div class="big-label">Hiểu tiền hơn mỗi ngày.</div><p>MoMo mở rộng vai trò sang quản lý chi tiêu, bảo hiểm, tài chính cá nhân, Pay Later và các tính năng AI giúp người dùng tự tin hơn với tiền.</p></div>
+          <div class="moment-list">
+            <div class="moment"><i>1</i><div><b>Lương về</b><span>Content về lập kế hoạch chi tiêu, tiết kiệm, phân bổ ngân sách và nhắc thanh toán.</span></div></div>
+            <div class="moment"><i>2</i><div><b>Trước quyết định lớn</b><span>Giải thích đơn giản về bảo hiểm, khoản trả sau, dịch vụ tài chính phù hợp nhu cầu.</span></div></div>
+            <div class="moment"><i>3</i><div><b>Cuối tháng</b><span>Retargeting với thông điệp kiểm soát chi tiêu và tối ưu các khoản thanh toán định kỳ.</span></div></div>
+          </div>
+        </div>
+        <div id="lifestyle" class="territory-panel">
+          <div class="card"><div class="big-label">Một app, nhiều niềm vui nhỏ.</div><p>MoMo hiện diện trong các nhu cầu đời sống: phim ảnh, du lịch, ăn uống, mua sắm, gaming, thiện nguyện và trải nghiệm ưu đãi.</p></div>
+          <div class="moment-list">
+            <div class="moment"><i>1</i><div><b>Ăn uống & café</b><span>Kích hoạt voucher gần điểm bán qua Awing, DOOH khu văn phòng và nội dung lifestyle.</span></div></div>
+            <div class="moment"><i>2</i><div><b>Giải trí cuối tuần</b><span>Gợi mở đặt vé phim, sự kiện, du lịch ngắn ngày và trải nghiệm gia đình.</span></div></div>
+            <div class="moment"><i>3</i><div><b>Thiện nguyện</b><span>Kể câu chuyện Ví Nhân Ái để củng cố hình ảnh công nghệ có trách nhiệm và gần gũi.</span></div></div>
+          </div>
+        </div>
+        <div id="merchant" class="territory-panel">
+          <div class="card"><div class="big-label">Bán hàng dễ hơn. Nhận tiền nhanh hơn.</div><p>MoMo trở thành đối tác tăng trưởng cho merchant: nhận thanh toán, phát ưu đãi, tạo traffic, giữ chân khách hàng và đo lường hiệu quả.</p></div>
+          <div class="moment-list">
+            <div class="moment"><i>1</i><div><b>Cửa hàng F&B / retail</b><span>Admicro media OS kích hoạt khách quanh điểm bán với voucher, QR, wifi coupon và survey.</span></div></div>
+            <div class="moment"><i>2</i><div><b>SME chuyển đổi số</b><span>Nội dung B2B đơn giản hóa lợi ích: nhận tiền, quản lý đơn, thông báo chuyển khoản, ưu đãi khách quay lại.</span></div></div>
+            <div class="moment"><i>3</i><div><b>Partner campaign</b><span>Co-marketing giữa MoMo và chuỗi merchant/nhãn hàng để cùng tăng traffic và transaction.</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="creative">
+      <div class="wrap">
+        <div class="section-title">
+          <div class="kicker">Định hướng sáng tạo theo ngữ cảnh</div>
+          <h2>Thông điệp cần ngắn, dễ nhớ, có hành động rõ và thay đổi theo từng bối cảnh tiêu dùng.</h2>
+          <p>Mỗi thông điệp bên dưới có thể triển khai trên premium display, native content, DOOH, app/mobility banner, wifi marketing, QR/coupon hoặc retargeting.</p>
+        </div>
+        <div class="creative-grid">
+          <div class="creative"><div class="context">QR / Offline payment</div><h3>Ra quán, chạm MoMo. Xong trong một nhịp.</h3><p>Dùng cho café, F&B, cửa hàng tiện lợi, TTTM, khu văn phòng và điểm mua sắm.</p></div>
+          <div class="creative"><div class="context">Bill payment</div><h3>Hóa đơn tới ngày. MoMo nhắc nhẹ, bạn xử lý gọn.</h3><p>Dùng cho chu kỳ cuối tháng, gói nội dung quản lý tài chính cá nhân và retargeting.</p></div>
+          <div class="creative"><div class="context">Lifestyle & ticketing</div><h3>Cuối tuần vui hơn khi ưu đãi nằm sẵn trong MoMo.</h3><p>Dùng cho phim ảnh, ăn uống, du lịch, sự kiện, giải trí gia đình và mùa cao điểm.</p></div>
+          <div class="creative"><div class="context">Smart finance</div><h3>Hiểu tiền hơn một chút. Làm được nhiều hơn mỗi ngày.</h3><p>Dùng cho AI financial assistant, quản lý chi tiêu, bảo hiểm, Pay Later và giáo dục tài chính.</p></div>
+          <div class="creative"><div class="context">Merchant</div><h3>Khách trả nhanh hơn. Cửa hàng bán dễ hơn.</h3><p>Dùng cho SME, merchant solution, QR acceptance, loa báo chuyển khoản và co-marketing.</p></div>
+          <div class="creative"><div class="context">Social good</div><h3>Một lần chạm nhỏ. Một điều tốt đẹp được nối dài.</h3><p>Dùng cho Ví Nhân Ái, CSR, mùa lễ Tết và các chiến dịch cộng đồng.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-title">
+          <div class="kicker">Lịch kích hoạt khoảnh khắc</div>
+          <h2>Lập kế hoạch theo nhịp tiêu dùng, thay vì chỉ chia theo kênh.</h2>
+          <p>Mỗi giai đoạn cần xác định rõ trigger, use-case dẫn dắt, thông điệp chính và vai trò từng lớp Admicro media OS.</p>
+        </div>
+        <div class="timeline">
+          <div class="phase"><div class="time">Always-on</div><div class="content"><h3>Nhu cầu tài chính hằng ngày</h3><p>QR Pay, chuyển tiền, hóa đơn, nạp tiền, ăn uống, di chuyển. Kênh chính: content, DOOH văn phòng/chung cư, mobility banner, retargeting.</p></div></div>
+          <div class="phase"><div class="time">Chu kỳ tháng</div><div class="content"><h3>Lương về, hóa đơn đến hạn, cuối tháng</h3><p>Giáo dục tài chính cá nhân, quản lý chi tiêu, trả hóa đơn, gợi ý ưu đãi. Kênh chính: native content, display, data audience, CRM/retargeting.</p></div></div>
+          <div class="phase"><div class="time">Mùa cao điểm</div><div class="content"><h3>Tết, hè, back-to-school, shopping festival</h3><p>Tăng reach và frequency, đẩy voucher/partner campaign, nhắc nhớ thanh toán và mua dịch vụ. Kênh chính: premium display, DOOH, Awing, GreenSM.</p></div></div>
+          <div class="phase"><div class="time">Partner launch</div><div class="content"><h3>Co-marketing với merchant/nhãn hàng</h3><p>Kích hoạt ưu đãi tại điểm bán, thúc đẩy transaction, đo lường theo interaction, coupon save/redeem, store visit proxy và merchant uplift.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="partnership">
+      <div class="wrap">
+        <div class="section-title">
+          <div class="kicker">Khung hợp tác đề xuất</div>
+          <h2>Bốn lớp hợp tác cho Admicro media OS x MoMo.</h2>
+        </div>
+        <div class="grid-4">
+          <div class="card"><div class="num">Lớp 01</div><h3>Brand Trust & Use-case Education</h3><p>Duy trì hiện diện quanh năm để củng cố niềm tin, giải thích tính năng và mở rộng nhận thức từ payment sang financial assistant.</p></div>
+          <div class="card"><div class="num">Lớp 02</div><h3>Commerce & Lifestyle Burst</h3><p>Tăng tốc theo mùa vụ, partner campaign, voucher, ticketing, F&B, du lịch, Tết và shopping festival.</p></div>
+          <div class="card"><div class="num">Lớp 03</div><h3>Merchant Growth Program</h3><p>Gói truyền thông riêng cho merchant/SME: nhận thanh toán, ưu đãi, traffic, khách quay lại và giải pháp tại cửa hàng.</p></div>
+          <div class="card"><div class="num">Lớp 04</div><h3>Data, Retargeting & Reporting</h3><p>Tạo tệp theo hành vi tương tác, tối ưu thông điệp tuần tự và báo cáo toàn phễu theo từng mục tiêu.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-title">
+          <div class="kicker">Khung đo lường</div>
+          <h2>Báo cáo nên phản ánh toàn phễu: từ nhận biết đến hành động.</h2>
+        </div>
+        <div class="measure">
+          <div class="card"><b>Awareness</b><span>Reach, impression, frequency, viewable impression, brand-safe inventory.</span></div>
+          <div class="card"><b>Engagement</b><span>CTR, video completion, content scroll depth, interaction, survey response.</span></div>
+          <div class="card"><b>Use-case intent</b><span>Click theo tính năng: QR Pay, hóa đơn, vé, tài chính, voucher, merchant.</span></div>
+          <div class="card"><b>Activation</b><span>Coupon save/redeem, QR scan proxy, landing action, app deep-link click.</span></div>
+          <div class="card"><b>Optimization</b><span>Audience pool, retargeting performance, creative learning, partner/merchant report.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-title">
+          <div class="kicker">Vì sao Admicro media OS</div>
+          <h2>Admicro media OS bổ sung lớp chiến lược giúp MoMo kết nối thương hiệu, người dùng và merchant bằng media, dữ liệu và kích hoạt.</h2>
+        </div>
+        <div class="grid-3">
+          <div class="card"><h3>Uy tín</h3><p>Môi trường nội dung phù hợp để kể câu chuyện tài chính số an toàn, dễ hiểu và gần gũi với người dùng đại chúng.</p></div>
+          <div class="card"><h3>Kết nối</h3><p>Tài sản truyền thông trải rộng từ online đến offline, từ nội dung đến điểm mua, từ người dùng cuối đến merchant.</p></div>
+          <div class="card"><h3>Theo ngữ cảnh</h3><p>Tối ưu thông điệp theo thời điểm, hành vi, địa điểm và nhu cầu sử dụng thực tế của từng nhóm audience.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h2>Admicro media OS x MoMo</h2>
+          <p>Tài liệu đề xuất hợp tác giữa Admicro media OS và MoMo, xây dựng theo bài toán thương hiệu MoMo: financial assistant, payment moments, lifestyle services, partner ecosystem và merchant growth.</p>
+        </div>
+        <div class="contact">
+          <b>Thông tin liên hệ</b>
+          <p>NGUYỄN QUỐC KHÁNH<br/>Giám đốc Sản phẩm Chiến lược Cấp cao ADMICRO<br/>Đại diện phát triển giải pháp Admicro media OS<br/>0911 345 555</p>
+        </div>
+      </div>
+      <div class="source">Tài liệu nội bộ phục vụ đề xuất hợp tác Admicro media OS x MoMo. Nội dung, số liệu, tài sản thương hiệu và phạm vi triển khai cần được xác nhận trước khi gửi khách hàng chính thức.</div>
+    </div>
+  </footer>
+  <script>
+    const tabs = document.querySelectorAll('.tab');
+    const panels = document.querySelectorAll('.territory-panel');
+    tabs.forEach(tab => tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      panels.forEach(p => p.classList.remove('active'));
+      tab.classList.add('active');
+      document.getElementById(tab.dataset.tab).classList.add('active');
+    }));
+  </script>
+</body>
+</html>
